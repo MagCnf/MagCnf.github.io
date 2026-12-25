@@ -1,4 +1,3 @@
-// Author: parameswaran_r
 // StockLedger site: theme switch, scroll story, reveals, tabs, counters, lightbox. No libraries.
 (() => {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches

@@ -1,5 +1,4 @@
 <!doctype html>
-<!-- Author: parameswaran_r -->
 <html lang="en" data-theme="cream">
 <head>
 <meta charset="utf-8">
@@ -29,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400..600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=13">
+<link rel="stylesheet" href="css/site.css?v=15">
 <link rel="preload" as="image" href="shots/dash.webp">
 </head>
 <body>
@@ -112,7 +111,7 @@
 
     <div class="stage rv d2">
       <div class="tilt">
-        <div class="frame zoomable">
+        <div class="frame">
           <div class="frame-bar"><i></i><i></i><i></i><span class="url">app.stockledger / dashboard</span></div>
           <div class="frame-view"><img src="shots/dash.webp" alt="StockLedger dashboard: stock value, vendor dues, buyer receivables, six months of money in and out, deliveries on the road" width="1440" height="900"></div>
         </div>
@@ -175,60 +174,60 @@
           <h3>The gate counts who came.</h3>
           <p>Workers punch in with their face at the site gate. The labour sheet fills itself; a missing out-punch goes to Punch review instead of becoming a guess.</p>
           <div class="tags"><span class="tag">Face devices</span><span class="tag">Morning &amp; evening OT</span><span class="tag">Punch review</span></div>
-          <div class="day-m frame zoomable"><div class="frame-view"><img src="shots/review.webp" alt="Punch review on labour attendance" loading="lazy"></div></div>
+          <div class="day-m frame"><div class="frame-view"><img src="shots/review.webp" alt="Punch review on labour attendance" loading="lazy"></div></div>
         </div>
         <div class="day-step" data-url=" / purchase-requests" data-cap="Purchase requests: what the site asked, what the office approved, and why.">
           <span class="t">09:40</span><span class="when">Site engineer · phone</span>
           <h3>The site asks. The office decides.</h3>
           <p>A request with the date the material is needed and the date it will be used. The office compares vendor quotes, approves a quantity with a reason, and orders.</p>
           <div class="tags"><span class="tag">Vendor quotes</span><span class="tag">Approval limits</span><span class="tag">PR → PO</span></div>
-          <div class="day-m frame zoomable"><div class="frame-view"><img src="shots/pr.webp" alt="Purchase requests" loading="lazy"></div></div>
+          <div class="day-m frame"><div class="frame-view"><img src="shots/pr.webp" alt="Purchase requests" loading="lazy"></div></div>
         </div>
         <div class="day-step" data-url=" / deliveries" data-cap="Deliveries: every truck on the road, with the driver's own link.">
           <span class="t">11:15</span><span class="when">On the road</span>
           <h3>The truck is on its way.</h3>
           <p>The driver gets a link, no app. Dispatch, arrival at the site, several loads on one PO, e-way bill numbers where the value needs one.</p>
           <div class="tags"><span class="tag">Driver link</span><span class="tag">Several loads</span><span class="tag">E-way bill</span></div>
-          <div class="day-m frame zoomable"><div class="frame-view"><img src="shots/deliveries.webp" alt="Deliveries" loading="lazy"></div></div>
+          <div class="day-m frame"><div class="frame-view"><img src="shots/deliveries.webp" alt="Deliveries" loading="lazy"></div></div>
         </div>
         <div class="day-step" data-url=" / goods-receipt" data-cap="Goods receipt: received against the PO, with the challan photo; the bill follows.">
           <span class="t">12:30</span><span class="when">Stores</span>
           <h3>Stores receive. The bill raises itself.</h3>
           <p>Received against the PO line, extra or short noted, challan photographed. Stock goes up at that site and the vendor's bill is ready, due by their terms.</p>
           <div class="tags"><span class="tag">GRN</span><span class="tag">Challan photo</span><span class="tag">MSME 45 days</span></div>
-          <div class="day-m frame zoomable"><div class="frame-view"><img src="shots/grn.webp" alt="Goods receipt" loading="lazy"></div></div>
+          <div class="day-m frame"><div class="frame-view"><img src="shots/grn.webp" alt="Goods receipt" loading="lazy"></div></div>
         </div>
         <div class="day-step" data-url=" / labour-outturn" data-cap="Labour outturn: the PRW gang's measured work, verified and approved.">
           <span class="t">15:00</span><span class="when">Afternoon · the gang</span>
           <h3>The gang's work is measured.</h3>
-          <p>PRW work is measured line by line against the rate card. Verify, approve, and the PRW bill raises itself for the week.</p>
-          <div class="tags"><span class="tag">Rate cards</span><span class="tag">nos × l × b × h</span><span class="tag">Weekly rounds</span></div>
-          <div class="day-m frame zoomable"><div class="frame-view"><img src="shots/outturn.webp" alt="Labour outturn" loading="lazy"></div></div>
+          <p>The gang's work is measured on site and checked in the office, and their bill for the week follows from it.</p>
+          <div class="tags"><span class="tag">Rate cards</span><span class="tag">Measured work</span><span class="tag">Weekly bills</span></div>
+          <div class="day-m frame"><div class="frame-view"><img src="shots/outturn.webp" alt="Labour outturn" loading="lazy"></div></div>
         </div>
         <div class="day-step" data-url=" / bill-check" data-cap="Bill check: every bill against what was ordered and received, before anyone pays it.">
           <span class="t">16:30</span><span class="when">Office · accounts</span>
           <h3>No bill is paid unchecked.</h3>
-          <p>Rate against the PO, quantity against the GRN, GST against the vendor, photo against the paper. Flag it, write why, and pay only what's checked.</p>
+          <p>Every bill is matched to what was ordered and what arrived before anyone pays it. Anything that doesn't match is flagged, with the reason.</p>
           <div class="tags"><span class="tag">Checked</span><span class="tag">Flagged</span><span class="tag">Pay checked bills only</span></div>
-          <div class="day-m frame zoomable"><div class="frame-view"><img src="shots/billcheck.webp" alt="Bill check" loading="lazy"></div></div>
+          <div class="day-m frame"><div class="frame-view"><img src="shots/billcheck.webp" alt="Bill check" loading="lazy"></div></div>
         </div>
         <div class="day-step" data-url=" / accounts" data-cap="Books: every bill, payment and receipt has already posted its own double entry.">
           <span class="t">18:10</span><span class="when">Paid</span>
           <h3>Paid. Posted. Ready to file.</h3>
           <p>The payment posts its own double entry, TDS is taken under the right section, and the GST return for the month already has the line.</p>
           <div class="tags"><span class="tag">Double entry</span><span class="tag">TDS 393</span><span class="tag">GSTR-3B</span></div>
-          <div class="day-m frame zoomable"><div class="frame-view"><img src="shots/books.webp" alt="Books" loading="lazy"></div></div>
+          <div class="day-m frame"><div class="frame-view"><img src="shots/books.webp" alt="Books" loading="lazy"></div></div>
         </div>
         <div class="day-step" data-url=" / dashboard" data-cap="The owner's dashboard: six months of money, what needs you, trucks on the road.">
           <span class="t">21:00</span><span class="when">Owner · evening</span>
           <h3>The owner sees the whole day.</h3>
           <p>What came in, what went out, what's waiting for you, and what needs attention, by email every morning if you want it.</p>
           <div class="tags"><span class="tag">Needs attention</span><span class="tag">Daily alerts</span><span class="tag">All sites</span></div>
-          <div class="day-m frame zoomable"><div class="frame-view"><img src="shots/dash2.webp" alt="Dashboard" loading="lazy"></div></div>
+          <div class="day-m frame"><div class="frame-view"><img src="shots/dash2.webp" alt="Dashboard" loading="lazy"></div></div>
         </div>
       </div>
       <div class="day-view">
-        <div class="frame zoomable">
+        <div class="frame">
           <div class="frame-bar"><i></i><i></i><i></i><span class="url" id="dayUrl">app.stockledger</span></div>
           <div class="frame-view">
             <img src="shots/review.webp" alt="Punch review" loading="lazy">
@@ -255,26 +254,22 @@
         <h2 class="split">Pay for work done, <span class="serif grad-text">not for guesses.</span></h2>
         <p class="lead rv">Labour is the biggest cost nobody measures. StockLedger knows who came, what each gang built, and what that's worth, before the money leaves.</p>
         <ul class="ticks rv d1">
-          <li><svg><use href="#i-check"/></svg><span><b>PRW gangs on rate cards.</b> A residential card of 182 rated items comes with it; measure by nos × l × b × h, and the bill follows the measurement.</span></li>
-          <li><svg><use href="#i-check"/></svg><span><b>Verify, approve, bill.</b> Weekly rounds raise the PRW bill with GST and TDS inside; advances come back off it.</span></li>
-          <li><svg><use href="#i-check"/></svg><span><b>Team sheets that add up.</b> Full and half days, OT, the head's commission worked out, approve and lock.</span></li>
-          <li><svg><use href="#i-check"/></svg><span><b>Gate devices.</b> Face punches fill the sheet; odd days wait in Punch review for a person to decide.</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>PRW gangs paid by measurement.</b> Rate cards come ready to use, and what the gang built is what the bill says.</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Checked before it is paid.</b> Every gang bill is verified and approved, with tax and advances already taken care of.</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Team sheets that add up.</b> Days, overtime and the team head's share worked out for you.</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Gate devices.</b> Face punches fill the sheet; anything unusual waits for a person to decide.</span></li>
         </ul>
       </div>
       <div class="swap-view rv d1" data-swap="auto">
         <div class="tabs" role="tablist" aria-label="Labour screens"><span class="ind" aria-hidden="true"></span>
           <button role="tab" aria-selected="true" data-k="outturn" data-url=" / labour-outturn" data-cap="The outturn board: cards from measuring to approved, by gang and work.">Outturn</button>
           <button role="tab" aria-selected="false" data-k="labour" data-url=" / labour" data-cap="Team week sheet: tap a day, approve the week, the bill is ready.">Week sheet</button>
-          <button role="tab" aria-selected="false" data-k="review" data-url=" / labour / punch review" data-cap="Punch review: a missing out-punch is decided by a person, never assumed.">Punch review</button>
-          <button role="tab" aria-selected="false" data-k="jobs" data-url=" / job-cards" data-cap="Job cards: every team's work on a board, from to-do to inspection, with what is earned.">Job cards</button>
         </div>
-        <div class="frame zoomable">
+        <div class="frame">
           <div class="frame-bar"><i></i><i></i><i></i><span class="url">app.stockledger</span></div>
           <div class="frame-view">
             <img data-k="outturn" src="shots/outturn.webp" alt="Labour outturn board" loading="lazy">
             <img data-k="labour" src="shots/labour.webp" alt="Labour week sheet" loading="lazy">
-            <img data-k="review" src="shots/review.webp" alt="Punch review" loading="lazy">
-            <img data-k="jobs" src="shots/jobs.webp" alt="Job cards board" loading="lazy">
           </div>
         </div>
         <p class="swap-cap"></p>
@@ -299,27 +294,21 @@
           <span class="st"><i>6</i>Escalation</span>
         </div>
         <ul class="ticks rv d2">
-          <li><svg><use href="#i-check"/></svg><span><b>Client RA bills that are tax invoices,</b> with retention, client advance recovery and TDS worked out.</span></li>
-          <li><svg><use href="#i-check"/></svg><span><b>Subcontractor RA bills</b> by % or by measurement, with retention, advance back and TDS before you save.</span></li>
-          <li><svg><use href="#i-check"/></svg><span><b>Price escalation</b> from the price index, and bank guarantees and EMD that warn before they lapse.</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Client RA bills ready to send,</b> with every deduction worked out.</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Subcontractor bills</b> that match the work done, checked before you pay.</span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Price escalation,</b> and bank guarantees that warn you before they lapse.</span></li>
         </ul>
       </div>
       <div class="swap-view rv" data-swap="auto">
         <div class="tabs" role="tablist" aria-label="Contract screens"><span class="ind" aria-hidden="true"></span>
-          <button role="tab" aria-selected="true" data-k="tender" data-url=" / tenders" data-cap="A tender estimate: cost per unit, overhead and profit, the quote to submit.">Tender</button>
-          <button role="tab" aria-selected="false" data-k="boq" data-url=" / contract-billing / BOQ" data-cap="The BOQ: items, rates before GST, measured so far and billed.">BOQ</button>
+          <button role="tab" aria-selected="true" data-k="boq" data-url=" / contract-billing / BOQ" data-cap="The BOQ: items, rates before GST, measured so far and billed.">BOQ</button>
           <button role="tab" aria-selected="false" data-k="contract" data-url=" / contract-billing" data-cap="Contract billing: RA bills to the client, what's received, retention held.">RA bills</button>
-          <button role="tab" aria-selected="false" data-k="var" data-url=" / contract-billing / variations" data-cap="Variations: new items and quantity changes, sent to the client to approve.">Variations</button>
-          <button role="tab" aria-selected="false" data-k="subra" data-url=" / bills / subcontractor" data-cap="Subcontractor RA bills, worked out to the paisa before you pay.">Subcontractors</button>
         </div>
-        <div class="frame zoomable">
+        <div class="frame">
           <div class="frame-bar"><i></i><i></i><i></i><span class="url">app.stockledger</span></div>
           <div class="frame-view">
-            <img data-k="tender" src="shots/tender2.webp" alt="Tender estimate" loading="lazy">
             <img data-k="boq" src="shots/boq.webp" alt="BOQ" loading="lazy">
             <img data-k="contract" src="shots/contract.webp" alt="Contract billing" loading="lazy">
-            <img data-k="var" src="shots/variations.webp" alt="Variations" loading="lazy">
-            <img data-k="subra" src="shots/subra.webp" alt="Subcontractor RA bills" loading="lazy">
           </div>
         </div>
         <p class="swap-cap"></p>
@@ -351,19 +340,20 @@
         <h3>The project, open book.</h3>
         <p>Progress against the plan, the BOQ, RA bills with their advance set off, shared papers, and variations they approve or reject from the portal.</p>
         <div class="minis"><span class="mini">Progress vs plan</span><span class="mini">BOQ</span><span class="mini">RA bills</span><span class="mini">Approve variations</span></div>
-        <div class="frame zoomable tall"><div class="frame-view"><img src="shots/portal_project.webp" alt="Client portal for a contract project" loading="lazy"></div></div>
+        <div class="frame tall"><div class="frame-view"><img src="shots/portal_project.webp" alt="Client portal for a contract project" loading="lazy"></div></div>
       </article>
       <article class="cl-card wide rv">
         <div>
           <span class="eyebrow">Service desk</span>
           <h3>A QR on the wall. A ticket in the office.</h3>
           <p>Residents scan the poster at the lift or the pump room and raise a complaint, with no app and no sign-in. Each ticket is due by its priority, escalates to the owner when it's late, and only the client can close it, with a rating.</p>
+        </div>
+        <div>
           <div class="sla">
             <div><b>4 h</b><small>Urgent</small></div><div><b>24 h</b><small>High</small></div><div><b>3 d</b><small>Normal</small></div><div><b>7 d</b><small>Low</small></div>
           </div>
           <div class="minis"><span class="mini">Lift, water, power, fire</span><span class="mini">Warranty &amp; AMC dates</span><span class="mini">Stars from the client</span></div>
         </div>
-        <div class="frame zoomable"><div class="frame-bar"><i></i><i></i><i></i><span class="url">app.stockledger / service-desk</span></div><div class="frame-view"><img src="shots/desk.webp" alt="Service desk" loading="lazy"></div></div>
       </article>
     </div>
   </div>
@@ -405,18 +395,12 @@
         <div class="tabs" role="tablist" aria-label="Owner screens"><span class="ind" aria-hidden="true"></span>
           <button role="tab" aria-selected="true" data-k="dash" data-url=" / dashboard" data-cap="Needs attention, money by month, low stock and trucks on the road.">Dashboard</button>
           <button role="tab" aria-selected="false" data-k="fc" data-url=" / cash-forecast" data-cap="Cash flow forecast: week by week, what's coming in and going out.">Cash forecast</button>
-          <button role="tab" aria-selected="false" data-k="bud" data-url=" / site-budget" data-cap="Site budget against what's spent and committed, head by head.">Budgets</button>
-          <button role="tab" aria-selected="false" data-k="rep" data-url=" / reports" data-cap="Reports: cash in and out by project, payables ageing, material by site.">Reports</button>
-          <button role="tab" aria-selected="false" data-k="find" data-url=" / find" data-cap="Ctrl K: jump to any page, report, ledger or site.">Find</button>
         </div>
-        <div class="frame zoomable">
+        <div class="frame">
           <div class="frame-bar"><i></i><i></i><i></i><span class="url">app.stockledger</span></div>
           <div class="frame-view">
             <img data-k="dash" src="shots/dash2.webp" alt="Dashboard" loading="lazy">
             <img data-k="fc" src="shots/forecast.webp" alt="Cash flow forecast" loading="lazy">
-            <img data-k="bud" src="shots/budget.webp" alt="Site budget" loading="lazy">
-            <img data-k="rep" src="shots/reports.webp" alt="Reports" loading="lazy">
-            <img data-k="find" src="shots/find.webp" alt="Find anything" loading="lazy">
           </div>
         </div>
         <p class="swap-cap"></p>
@@ -445,11 +429,7 @@
       <figure><div class="phone"><div class="scr"><img src="shots/p_dash.webp" alt="Dashboard on a phone" loading="lazy"></div></div><figcaption><b>Dashboard</b>What needs you today</figcaption></figure>
       <figure><div class="phone"><div class="scr"><img src="shots/p_labour.webp" alt="Labour sheet on a phone" loading="lazy"></div></div><figcaption><b>Labour</b>Tap a day, done</figcaption></figure>
       <figure><div class="phone"><div class="scr"><img src="shots/p_grn.webp" alt="Goods receipt on a phone" loading="lazy"></div></div><figcaption><b>Goods receipt</b>At the gate, with a photo</figcaption></figure>
-      <figure><div class="phone"><div class="scr"><img src="shots/p_pr.webp" alt="Purchase requests on a phone" loading="lazy"></div></div><figcaption><b>Requests</b>Ask for material from site</figcaption></figure>
       <figure><div class="phone"><div class="scr"><img src="shots/p_diary.webp" alt="Daily report on a phone" loading="lazy"></div></div><figcaption><b>Daily report</b>Weather, work, hold-ups</figcaption></figure>
-      <figure><div class="phone"><div class="scr"><img src="shots/p_outturn.webp" alt="Labour outturn on a phone" loading="lazy"></div></div><figcaption><b>Outturn</b>Measure the gang's work</figcaption></figure>
-      <figure><div class="phone"><div class="scr"><img src="shots/p_desk.webp" alt="Service desk on a phone" loading="lazy"></div></div><figcaption><b>Service desk</b>Tickets on the move</figcaption></figure>
-      <figure><div class="phone"><div class="scr"><img src="shots/p_attendance.webp" alt="Attendance on a phone" loading="lazy"></div></div><figcaption><b>Attendance</b>Check in, leave, payslip</figcaption></figure>
     </div>
   </div>
 </section>
@@ -508,42 +488,6 @@
   </div>
 </section>
 
-<section class="sec gallery" id="screens" style="padding-top:60px">
-  <div class="wrap">
-    <div class="sec-head center">
-      <span class="eyebrow rv"><span class="n">11</span> Real screens</span>
-      <h2 class="big split">Not a mock-up. <span class="serif grad-text">The app itself.</span></h2>
-    </div>
-    <div class="swap-view rv" data-swap="click">
-      <div class="tabs" role="tablist" aria-label="Screens"><span class="ind" aria-hidden="true"></span>
-        <button role="tab" aria-selected="true" data-k="sales" data-url=" / sales" data-cap="Flat sales: units, bookings, stage demands and collections.">Flat sales</button>
-        <button role="tab" aria-selected="false" data-k="assets" data-url=" / assets" data-cap="Machines: where each one is, service due, hire to sites.">Machines</button>
-        <button role="tab" aria-selected="false" data-k="tools" data-url=" / assets / small tools" data-cap="Small tools counted at every site and the yard.">Small tools</button>
-        <button role="tab" aria-selected="false" data-k="sched" data-url=" / schedule" data-cap="Project schedule: planned against actual, tied to the job cards.">Schedule</button>
-        <button role="tab" aria-selected="false" data-k="diary" data-url=" / daily-report" data-cap="Daily report: labour, material, machines and work done, filled in from the day.">Daily report</button>
-        <button role="tab" aria-selected="false" data-k="tb" data-url=" / financials" data-cap="Trial balance, P&amp;L and balance sheet, for the company or one site.">Financials</button>
-        <button role="tab" aria-selected="false" data-k="sal" data-url=" / attendance / salary register" data-cap="Salary register: days paid, earnings, deductions, and a payslip for each person.">Salary</button>
-        <button role="tab" aria-selected="false" data-k="att" data-url=" / attendance" data-cap="Staff attendance: device punches, check-ins, leave and Sundays.">Attendance</button>
-      </div>
-      <div class="frame zoomable">
-        <div class="frame-bar"><i></i><i></i><i></i><span class="url">app.stockledger</span></div>
-        <div class="frame-view">
-          <img data-k="sales" src="shots/sales.webp" alt="Flat sales" loading="lazy">
-          <img data-k="assets" src="shots/assets.webp" alt="Machines and assets" loading="lazy">
-          <img data-k="tools" src="shots/tools.webp" alt="Small tools" loading="lazy">
-          <img data-k="sched" src="shots/schedule.webp" alt="Project schedule" loading="lazy">
-          <img data-k="diary" src="shots/diary.webp" alt="Daily report" loading="lazy">
-          <img data-k="tb" src="shots/tb.webp" alt="Financial statements" loading="lazy">
-          <img data-k="sal" src="shots/salary.webp" alt="Salary register" loading="lazy">
-          <img data-k="att" src="shots/attendance.webp" alt="Attendance" loading="lazy">
-        </div>
-      </div>
-      <p class="swap-cap" style="text-align:center"></p>
-      <p style="text-align:center;color:var(--dim);font-size:13px;margin-top:4px">Demo company and invented names. Your own data stays on your server.</p>
-    </div>
-  </div>
-</section>
-
 <section class="sec" id="trust" style="padding-top:60px">
   <div class="wrap">
     <div class="own rv">
@@ -570,11 +514,11 @@
         <p>49.4 million rows, 11 GB, two companies. The slow parts were found, fixed and measured again.</p>
       </div>
       <div class="mrows">
-        <div class="mrow"><span>Site money position</span><s>143 s</s><b>0.44 s</b></div>
-        <div class="mrow"><span>One person's audit trail</span><s>8.6 s</s><b>4 ms</b></div>
-        <div class="mrow"><span>A week's labour, every site</span><s>681 ms</s><b>2 ms</b></div>
-        <div class="mrow"><span>GST rule-37 reversal</span><s>12.2 s</s><b>3.0 s</b></div>
-        <div class="mrow"><span>Stock value, all sites</span><s>15 min+</s><b>9.9 s</b></div>
+        <div class="mrow"><span>Site money position</span><b>0.44 s</b></div>
+        <div class="mrow"><span>One person's audit trail</span><b>4 ms</b></div>
+        <div class="mrow"><span>A week's labour, every site</span><b>2 ms</b></div>
+        <div class="mrow"><span>GST rule-37 reversal</span><b>3.0 s</b></div>
+        <div class="mrow"><span>Stock value, all sites</span><b>9.9 s</b></div>
       </div>
     </div>
   </div>
@@ -621,7 +565,7 @@
 <section class="sec" id="faq" style="padding-top:60px">
   <div class="wrap">
     <div class="sec-head center">
-      <span class="eyebrow rv"><span class="n">12</span> FAQ</span>
+      <span class="eyebrow rv"><span class="n">11</span> FAQ</span>
       <h2 class="big split">Questions builders ask</h2>
     </div>
     <div class="faq rv">
@@ -662,7 +606,6 @@
   </div>
 </footer>
 
-<div class="lb" id="lb" aria-hidden="true" role="dialog" aria-label="Screenshot"><img alt=""><button type="button" aria-label="Close"><svg width="18" height="18"><use href="#i-x"/></svg></button></div>
-<script src="js/site.js?v=13"></script>
+<script src="js/site.js?v=15"></script>
 </body>
 </html>
