@@ -188,7 +188,22 @@
 
   // Phone rail arrows
   const rail = $('.rail')
-  $$('[data-rail]').forEach((b) => b.addEventListener('click', () => rail.scrollBy({ left: +b.dataset.rail * 280, behavior: reduce ? 'auto' : 'smooth' })))
+  if (rail) {
+    const arrows = $$('[data-rail]')
+    // shown only when some phones are off the screen; each one greys out at its end
+    const fit = () => {
+      const room = rail.scrollWidth - rail.clientWidth
+      $('.rail-ctl').classList.toggle('off', room < 4)
+      arrows.forEach((b) => { b.disabled = +b.dataset.rail < 0 ? rail.scrollLeft < 4 : rail.scrollLeft > room - 4 })
+    }
+    arrows.forEach((b) => b.addEventListener('click', () => {
+      const [a, c] = $$('figure', rail)
+      rail.scrollBy({ left: +b.dataset.rail * (c.offsetLeft - a.offsetLeft), behavior: reduce ? 'auto' : 'smooth' })
+    }))
+    rail.addEventListener('scroll', fit, { passive: true })
+    addEventListener('resize', fit)
+    fit()
+  }
 
   // Lightbox for screenshots
   const lb = $('#lb'), lbImg = $('#lb img')
