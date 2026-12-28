@@ -28,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400..600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=15">
+<link rel="stylesheet" href="css/site.css?v=16">
 <link rel="preload" as="image" href="shots/dash.webp">
 </head>
 <body>
@@ -121,6 +121,22 @@
       <div class="float f2"><span class="ic r"><svg><use href="#i-flag"/></svg></span><div><b>Bill flagged</b><small>52 bags billed, 50 received</small></div></div>
       <div class="float f3"><span class="ic a"><svg><use href="#i-file"/></svg></span><div><b>GSTR-3B · ready</b><small>Worked out from every bill</small></div></div>
     </div>
+  </div>
+</section>
+
+<!-- The film: put the YouTube video id in data-yt. While it is empty the section stays hidden. -->
+<section class="film" id="film" data-yt="mAPNqKp9dSs" hidden>
+  <div class="wrap">
+    <div class="film-head">
+      <h2 class="split">The whole product, <span class="serif grad-text">in under three minutes.</span></h2>
+    </div>
+    <div class="film-box frame rv">
+      <a class="film-play" href="#film" target="_blank" rel="noopener" aria-label="Watch the StockLedger film, 2 minutes 40 seconds, with music">
+        <img src="shots/film.webp" alt="" width="1600" height="900" loading="lazy">
+        <span class="film-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a.8.8 0 0 0 1.2.7l11-6.8a.8.8 0 0 0 0-1.4l-11-6.8A.8.8 0 0 0 8 5.2Z" fill="currentColor"/></svg>Watch the film <small>2:40</small></span>
+      </a>
+    </div>
+    <div class="film-cta rv"><a href="#contact" class="btn btn-pri" data-magnet>Reach out for a demo <svg class="arr"><use href="#i-arrow"/></svg></a></div>
   </div>
 </section>
 
@@ -606,6 +622,6 @@
   </div>
 </footer>
 
-<script src="js/site.js?v=15"></script>
+<script src="js/site.js?v=16"></script>
 </body>
 </html>

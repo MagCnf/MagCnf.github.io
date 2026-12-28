@@ -51,6 +51,26 @@
   })
   $$('#navLinks a').forEach((a) => a.addEventListener('click', () => { nav.classList.remove('open'); menuBtn.setAttribute('aria-expanded', 'false') }))
 
+  // The film: shown once it has a YouTube id; YouTube itself loads only when someone presses play
+  const film = $('#film'), ytId = film?.dataset.yt
+  if (ytId) {
+    const play = $('.film-play', film)
+    play.href = 'https://www.youtube.com/watch?v=' + ytId
+    film.hidden = false
+    play.addEventListener('click', (e) => {
+      if (e.ctrlKey || e.metaKey || e.shiftKey) return
+      e.preventDefault()
+      const f = document.createElement('iframe')
+      f.src = `https://www.youtube-nocookie.com/embed/${ytId}?autoplay=1&rel=0&playsinline=1`
+      f.title = 'The StockLedger film'
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'
+      f.allowFullscreen = true
+      f.referrerPolicy = 'strict-origin-when-cross-origin'
+      play.replaceWith(f)
+      f.focus()
+    })
+  }
+
   // Headline words rise one after another
   $$('.split').forEach((el) => {
     const walk = (node) => {
